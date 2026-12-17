@@ -1,0 +1,33 @@
+{
+  "name": "default",
+  "source": "Starter look. Same timing and box geometry as the presets this tool was proven with; neutral colours. Copy this file and change values to make your own.",
+  "font_family": "Avenir Next",
+  "font_weight": 700,
+  "font_size": 84,
+  "line_height": 1.0,
+  "letter_spacing": 0,
+  "colors": {
+    "upcoming": "#b5b5b5",
+    "active": "#2f7ae5",
+    "spoken": "#2b2b2b"
+  },
+  "box": {
+    "color": "#f5f5f5",
+    "radius": 12,
+    "pad_x": 20,
+    "pad_y": 14
+  },
+  "box_top": 215,
+  "box_top_is_1920_scale": true,
+  "max_words": 5,
+  "pause_break": 0.35,
+  "hold_after": 0.25,
+  "bridge_gap": 0.8,
+  "min_last_word": 0.3,
+  "strip_trailing": ",.",
+  "replace": {},
+  "max_box_width": 840,
+  "min_scale": 0.75,
+  "target_words": 3.5,
+  "soft_pause": 0.22
+}
